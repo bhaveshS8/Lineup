@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="icon"
+      href="https://cdn.pixabay.com/photo/2025/03/24/15/10/ai-generated-9490956_1280.png"
+    />
+    <title>LineUp</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <style>
+      @media screen and (min-width: 1550px) {
+        main{
+          height: 600px;
+        }
+        
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <h3 class="text-warning">LineUp</h3>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarTogglerDemo02"
+            aria-controls="navbarTogglerDemo02"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="container collapse navbar-collapse"
+            id="navbarTogglerDemo02"
+          >
+            <ul class="navbar-nav me-auto ps-3 mb-2 mb-lg-0 fs-4">
+              <li class="nav-item mx-3">
+                <a
+                  class="nav-link active ps-lg-3"
+                  aria-current="page"
+                  href="index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item mx-3">
+                <a class="nav-link active ps-lg-3" aria-current="page" href="doctors.html"
+                  >Doctors</a
+                >
+              </li>
+              <li class="nav-item mx-3">
+                <a
+                  class="nav-link active ps-lg-3"
+                  aria-current="page"
+                  href="about.html"
+                  >About</a
+                >
+              </li>
+            </ul>
+            <a class="btn btn-outline-light me-4" type="submit" href="#lineup">
+              LineUp
+            </a>
+            <a class="btn btn-outline-light" type="submit" href="#register">
+              Register
+            </a>
+          
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="my-5 " style="min-height: 400px; ">
+      <div class="container">
+        <div class="accordion" id="accordionExample">
+          <div class="accordion-item text-bg-dark rounded">
+            <h2 class="accordion-header" id="headingOne">
+              <button
+                class="accordion-button collapsed bg-dark"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#about"
+                aria-expanded="false"
+                aria-controls="collapseOne"
+              >
+                <h5 class="text-warning">About Services</h5>
+              </button>
+            </h2>
+            <div
+              id="about"
+              class="accordion-collapse collapse show"
+              aria-labelledby="headingOne"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                A hospital queue app is a digital system for managing patient flow by allowing them to join a virtual queue, check their status, and receive real-time updates on their wait time and appointment. These apps improve patient experience by reducing physical wait times and anxiety, and help staff by automating administrative tasks, optimizing resource allocation, and providing data for operational improvements, ultimately leading to greater efficiency and higher satisfaction for both patients and hospital staff.  
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item text-bg-dark rounded">
+            <h2 class="accordion-header" id="headingTwo">
+              <button
+                class="accordion-button collapsed bg-dark"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#subscription"
+                aria-expanded="false"
+                aria-controls="collapseTwo"
+              >
+                <h5 class="text-warning">Subscription Plans</h5>
+              </button>
+            </h2>
+            <div
+              id="subscription"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingTwo"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                A hospital queue app subscription provides access to software that digitally manages patient flow, allowing users to book appointments, check in, and receive real-time updates on their waiting times and turn status via their phones. For patients, the subscription improves experience by reducing physical wait times and anxiety, while hospitals benefit from streamlined operations, reduced overcrowding, and better resource management. The subscription typically involves a fee for the hospital or clinic to use the software and its features, which can include virtual waiting rooms, automated notifications, and performance data collection for analysis.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item text-bg-dark rounded">
+            <h2 class="accordion-header" id="headingThree">
+              <button
+                class="accordion-button collapsed bg-dark"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#partners"
+                aria-expanded="false"
+                aria-controls="collapseThree"
+              >
+                <h5 class="text-warning">Our Partners</h5>
+              </button>
+            </h2>
+            <div
+              id="partners"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingThree"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                Hospital queue app partners are typically technology and service providers like software companies, mobile app developers, and IT solution providers that collaborate with hospitals to implement and manage queue management systems. These partners help hospitals reduce patient wait times and improve patient experience by offering solutions such as virtual queuing, appointment booking, real-time status updates via apps, SMS, or online platforms, and integrated patient management tools to streamline hospital operations. 
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item text-bg-dark rounded mb-5">
+            <h2 class="accordion-header" id="headingThree">
+              <button
+                class="accordion-button collapsed bg-dark"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#contact"
+                aria-expanded="false"
+                aria-controls="collapseThree"
+              >
+                <h5 class="text-warning">Contact US</h5>
+              </button>
+            </h2>
+            <div
+              id="contact"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingThree"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                <strong>This is the third item's accordion body.</strong> It is
+                hidden by default, until the collapse plugin adds the
+                appropriate classes that we use to style each element. These
+                classes control the overall appearance, as well as the showing
+                and hiding via CSS transitions. You can modify any of this with
+                custom CSS or overriding our default variables. It's also worth
+                noting that just about any HTML can go within the
+                , though the transition does limit
+                overflow.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <section>
+        <div class="container-fluid text-bg-dark mt-5">
+          <div class="container py-5 mt-5">
+            <div class="row g-4 mb-auto">
+              <div class="col-12 col-md-4 col-lg-4">
+                <h3>Our Partners</h3>
+                <ul class="list-unstyled mt-4 line-height-lg">
+                  <li>Wellbeing</li>
+                  <li>Healthy Life</li>
+                </ul>
+              </div>
+              <div class="col-12 col-md-4 col-lg-4">
+                <h3>Hospitals</h3>
+                <ul class="list-unstyled mt-4 line-height-lg">
+                  <li>Sarthak Hospital</li>
+                  <li>LifeCare Hospital</li>
+                </ul>
+              </div>
+              <div class="col-12 col-md-4 col-lg-4">
+                <h3>Contact</h3>
+                <ul class="list-unstyled mt-4 line-height-lg">
+                  <li><b>Email : </b>lineup@gmail.com</li>
+                  <li><b>Tel : </b>23537387</li>
+                </ul>
+              </div>
+            </div>
+            <div class="row justify-content-center align-items-center text-center py-3 mt-4">
+              <div class="col-12">
+                <p class="mb-0">© 2024 LineUp. All rights reserved.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
